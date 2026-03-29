@@ -1,0 +1,12 @@
+.{
+    .name = .cologz,
+    .version = "0.1.1",
+    .fingerprint = 0x8cd79d2f6324cebd,
+    .minimum_zig_version = "0.15.2",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}
