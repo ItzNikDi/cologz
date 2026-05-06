@@ -14,7 +14,7 @@ A _colorful_, simple stderr logger for Zig.
 1. Add cologz as a dependency in your `build.zig.zon`:
 
 ```
-zig fetch --save "git+https://github.com/ItzNikDi/cologz#main"
+zig fetch --save "git+https://github.com/ItzNikDi/cologz#0.16.0"
 ```
 
 2. In `build.zig`, add the `cologz` module as a dependency:

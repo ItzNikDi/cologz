@@ -1,8 +1,8 @@
 .{
     .name = .cologz,
-    .version = "0.1.1",
-    .fingerprint = 0x8cd79d2f6324cebd,
-    .minimum_zig_version = "0.15.2",
+    .version = "0.1.2",
+    .fingerprint = 0x8cd79d2f0a2c3570,
+    .minimum_zig_version = "0.16.0",
     .dependencies = .{},
     .paths = .{
         "build.zig",
