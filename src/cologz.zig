@@ -220,7 +220,7 @@ fn logWithMeta(
     comptime fmt: []const u8,
     args: anytype,
 ) void {
-    if (@intFromEnum(level) > @intFromEnum(runtime_log_level)) return;
+    if (@backingInt(level) > @backingInt(runtime_log_level)) return;
 
     const level_str = levelString(level);
     const scope_str = @tagName(scope);
@@ -343,6 +343,6 @@ test "logger handles empty messages" {
 
 test "logger handles long messages" {
     const logger = Module(.test_module, Color.cyan);
-    const long_msg = "a" ** 200;
-    logger.debug(long_msg, .{});
+    const long_msg: [200]u8 = @splat('a');
+    logger.debug(&long_msg, .{});
 }
